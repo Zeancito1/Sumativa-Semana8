@@ -1,7 +1,7 @@
 # Llanquihue Tour – Gestión de personas y servicios turísticos
 
 ## Autor
-- **Nombre:** _(escribe aquí tu nombre completo)_
+- **Nombre:** _(Dylan Jeremy Díaz Sánchez)_
 - **Carrera:** Analista Programador – DUOC UC
 - **Asignatura:** Desarrollo Orientado a Objetos I – Semana 5 (Evaluación 2), Semana 6 (Jerarquía de clases con herencia simple) y Semana 8 (Interfaces, polimorfismo y estructuras dinámicas)
 
